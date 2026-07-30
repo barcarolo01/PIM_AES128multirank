@@ -46,6 +46,6 @@ To simplify the plot, it is possible to generate a reduced version in which only
 python plot_ranks_scaling.py --filter-by-ranks
 ```
 
-![](Images/ranks_scaling.png "Ranks scaling")
+![](Images/rank_scaling.png "Ranks scaling")
 
-![](Images/ranks_scaling_no_AES_T.png "Ranks scaling")
+![](Images/rank_scaling_no_AES_T.png "Ranks scaling")
